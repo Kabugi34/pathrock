@@ -20,6 +20,14 @@ npm start
 npm run build
 ```
 
+## Browser checks
+
+```sh
+npm test
+```
+
+The Playwright smoke checks build the production app and serve it locally, using Microsoft Edge installed on the machine. They cover independent routes, shared navigation, the mobile menu, local company image assets, contact links, the retained homepage hero, browser console errors, and overflow at phone, tablet and desktop widths.
+
 ## Structure
 
 - `src/app/app.ts` — shared header, navigation and footer
@@ -27,4 +35,4 @@ npm run build
 - `src/styles.css` — shared design tokens, layout and responsive styles
 - `public/` — static assets
 
-Replace the sample Unsplash photography with approved company project images as they become available. Update the project portfolio copy and contact details from the company’s current records before publication.
+The gallery and leadership portraits are taken from the supplied Pathrock company profile. The homepage hero retains its existing Unsplash background image. Update the project portfolio copy and contact details from the company’s current records before publication.
